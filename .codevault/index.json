@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "solutions": [
+    {
+      "path": "LeetCode/Java/easy/First-Matching-Character-From-Both-Ends/Solution.java",
+      "metadata": {
+        "platform": "LeetCode",
+        "title": "First Matching Character From Both Ends",
+        "slug": "first-matching-character-from-both-ends",
+        "difficulty": "easy",
+        "language": "Java",
+        "url": "https://leetcode.com/problems/first-matching-character-from-both-ends/submissions/2209527777/",
+        "tags": [
+          "Two Pointers",
+          "String",
+          "Two Pointer"
+        ],
+        "solvedAt": "2026-12-04T17:52:26.933Z",
+        "patterns": [
+          "Two Pointer"
+        ],
+        "topics": [
+          "String"
+        ],
+        "timeComplexity": "O(n)",
+        "spaceComplexity": "O(1)"
+      },
+      "solvedAt": "2026-12-04T17:52:26.933Z"
+    }
+  ]
+}
