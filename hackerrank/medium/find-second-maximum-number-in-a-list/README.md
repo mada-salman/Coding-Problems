@@ -31,7 +31,7 @@ Print the runner-up score.
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-05T09:10:14.115Z  
+**Submitted:** 2026-12-05T09:10:14.505Z  
 
 ```py
 if __name__ == '__main__':
