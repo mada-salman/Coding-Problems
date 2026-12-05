@@ -1,4 +1,4 @@
-# Weather Observation Station 16
+# Weather Observation Station 15
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Medium-yellow)
 
@@ -21,15 +21,18 @@ where *LAT\_N* is the northern latitude and *LONG\_W* is the western longitude.
 **Language:** SQL  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-05T06:02:57.769Z  
+**Submitted:** 2026-12-05T06:01:07.043Z  
 
 ```sql
 /*
 Enter your query here.
 */
-select round(min(lat_n),4)
+select round(long_w,4)
 from station
-where lat_n > 38.7780;
+where lat_n=
+(select max(lat_n)
+from station 
+where lat_n<137.2345);
 
 ```
 
