@@ -1,9 +1,5 @@
 /*
 Enter your query here.
 */
-
-select salary*months,count(*)
-from employee 
-group by salary*months
-order by salary*months desc
-limit 1;
+select round(sum(lat_n),2),round(sum(long_w),2)
+from station;
