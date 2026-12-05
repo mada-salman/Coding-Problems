@@ -1,130 +1,49 @@
-# ⚡ Coding Solutions Portfolio
+<div align="center">
 
-> Automatically organized, analyzed, and updated by **CodeSyncVault**.
+# 🧠 Coding Solutions
 
-[![Total Solved](https://img.shields.io/badge/Total%20Solved-1-6e40c9)](docs/AllProblems.md) [![Basic](https://img.shields.io/badge/Basic-0-4c9aff)](docs/Basic.md) [![Easy](https://img.shields.io/badge/Easy-1-2ea44f)](docs/Easy.md) [![Medium](https://img.shields.io/badge/Medium-0-f9a825)](docs/Medium.md) [![Hard](https://img.shields.io/badge/Hard-0-d73a49)](docs/Hard.md) [![Powered by CodeSyncVault](https://img.shields.io/badge/Powered%20by-CodeSyncVault-6e40c9)](https://github.com/vivekkushwahaofficial/CodeSyncVault)
+![Total Solved](https://img.shields.io/badge/Total_Solved-1-blue?style=for-the-badge)
+![Streak](https://img.shields.io/badge/Streak-1_days-orange?style=for-the-badge)
+![Last Synced](https://img.shields.io/badge/Last_Synced-12--5--2026-green?style=for-the-badge)
+
+> 🚀 Auto-synced by [**PushMyCode**](https://github.com/PushMyCode-HQ) — solve it, forget it, it's on GitHub.
+
+</div>
 
 ---
 
-## 📑 Table of Contents
+## 📊 Stats
 
-- [📚 Solution Documentation](#-solution-documentation)
-- [📈 Detailed Statistics](#-detailed-statistics)
-- [⚙️ Workflow & Automation](#️-workflow--automation)
-- [🗂 Repository](#-repository)
+| Difficulty | Solved |
+|:---:|:---:|
+| 🟢 Easy | **0** |
+| 🟡 Medium | **1** |
+| 🔴 Hard | **0** |
+| **Total** | **1** |
 
-## 📊 Overview
+## 🛠️ Languages
 
-| Metric | Count |
-| --- | ---: |
-| 🏆 Total Solved | 1 |
-| 🔵 Basic | 0 |
-| 🟢 Easy | 1 |
-| 🟠 Medium | 0 |
-| 🔴 Hard | 0 |
+| Language | Solutions |
+|:---:|:---:|
+| SQL | **1** |
 
-## 📈 Progress
+## 📂 Repository Structure
 
-| Difficulty | Progress | Solved |
-| --- | --- | ---: |
-| 🔵 Basic | ░░░░░░░░░░░░░░░░░░░░ 0% | 0/1 |
-| 🟢 Easy | ████████████████████ 100% | 1/1 |
-| 🟠 Medium | ░░░░░░░░░░░░░░░░░░░░ 0% | 0/1 |
-| 🔴 Hard | ░░░░░░░░░░░░░░░░░░░░ 0% | 0/1 |
-
-## 🔥 Coding Activity
-
-![CodeSyncVault Coding Activity](.codevault/activity.svg)
-
-## 🧩 Pattern Index
-
-| Pattern | Problems |
-| --- | ---: |
-| [Two Pointer](patterns/Two%20Pointer.md) | 1 |
-
-## 📚 Topic Index
-
-| Topic | Problems |
-| --- | ---: |
-| [String](topics/String.md) | 1 |
-
-## 💻 Languages
-
-| Language | Problems |
-| --- | ---: |
-| Java | 1 |
-
-## 🌐 Platforms
-
-| Platform | Problems |
-| --- | ---: |
-| LeetCode | 1 |
-
-## 🕒 Recently Solved
-
-| Problem | Difficulty | Language | Platform | Date |
-| --- | --- | --- | --- | --- |
-| [First Matching Character From Both Ends](LeetCode/Java/easy/First-Matching-Character-From-Both-Ends/README.md) | Easy | Java | LeetCode | 2026-12-04 |
-
-## 📚 Solution Documentation
-
-| Resource | Description |
-| --- | --- |
-| 📚 [All Problems](docs/AllProblems.md) | Complete solution index |
-| 🔵 [Basic](docs/Basic.md) | Basic difficulty solutions |
-| 🟢 [Easy](docs/Easy.md) | Easy difficulty solutions |
-| 🟠 [Medium](docs/Medium.md) | Medium difficulty solutions |
-| 🔴 [Hard](docs/Hard.md) | Hard difficulty solutions |
-| 🧩 [Patterns](patterns/) | Problems grouped by solving pattern |
-| 📚 [Topics](topics/) | Problems grouped by topic |
-
-## 📈 Detailed Statistics
-
-Explore the complete repository analytics including:
-
-- Difficulty distribution
-- Platform distribution
-- Language usage
-- Pattern distribution
-- Topic distribution
-
-➡️ **[View Detailed Statistics](stats/progress.md)**
-
-## ⚙️ Workflow & Automation
-
-CodeSyncVault automatically keeps this repository organized:
-
-```text
-Accepted Solution
-       ↓
-Metadata Extraction
-       ↓
-Pattern & Topic Analysis
-       ↓
-Solution Packaging
-       ↓
-GitHub Sync
-       ↓
-Repository Index Update
-       ↓
-README & Documentation Regeneration
+```
+📦 coding-solutions/
+├── leetcode/
+│   ├── easy/
+│   ├── medium/
+│   └── hard/
+├── hackerrank/
+├── codechef/
+└── gfg/
 ```
 
-No manual statistics or documentation maintenance is required.
-
-## 🗂 Repository
-
-| Resource | Purpose |
-| --- | --- |
-| 📚 [.codevault/index.json](.codevault/index.json) | Repository source of truth |
-| 🔥 [.codevault/activity.svg](.codevault/activity.svg) | Coding activity heatmap |
-| 🧩 [patterns/](patterns/) | Pattern-based indexes |
-| 📚 [topics/](topics/) | Topic-based indexes |
-| 📖 [docs/](docs/) | Difficulty & problem documentation |
-| 📈 [stats/](stats/) | Repository statistics |
-
 ---
 
-### 🤖 Powered by CodeSyncVault
+<div align="center">
 
-This README and the repository documentation are generated automatically from the CodeSyncVault repository index.
+*Last updated: 2026-12-05* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
+
+</div>
